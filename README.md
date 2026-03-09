@@ -16,7 +16,8 @@
 daily-schedule/
 ├── README.md              # 项目说明
 ├── templates/             # 模板文件
-│   ├── daily-template.md  # 每日日程模板
+│   ├── simple-daily.md    # 简化版每日模板（推荐）
+│   ├── daily-template.md  # 详细版每日模板
 │   ├── health-tracker.md  # 健康追踪模板
 │   └── weekly-review.md   # 每周回顾模板
 ├── archives/              # 历史记录
@@ -26,7 +27,9 @@ daily-schedule/
 │   ├── reminders.json     # 提醒设置
 │   └── preferences.md     # 个人偏好
 └── scripts/               # 自动化脚本
-    └── generate-daily.py  # 每日生成脚本
+    ├── generate-simple-daily.py  # 简化版生成脚本
+    ├── generate-daily.py         # 详细版生成脚本
+    └── setup-reminders.sh        # 提醒设置脚本
 ```
 
 ## 🧠 ADHD 友好设计
@@ -77,6 +80,16 @@ daily-schedule/
 
 ## 🚀 快速开始
 
+### 简化版（推荐）
+```bash
+# 生成今日简化版日程
+python3 scripts/generate-simple-daily.py
+
+# 查看生成的文件
+cat archives/2026-03/simple-09.md
+```
+
+### 详细版
 1. **每日使用**：复制 `templates/daily-template.md` 到 `archives/2026-03/09.md`
 2. **健康记录**：使用 `templates/health-tracker.md` 记录每日健康数据
 3. **设置提醒**：编辑 `config/reminders.json` 配置个性化提醒
