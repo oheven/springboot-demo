@@ -1,0 +1,186 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-03-09",
+  "user": "lin",
+  "conditions": ["ADHD", "血糖控制", "减肥管理"],
+  "reminders": {
+    "morning": [
+      {
+        "name": "晨间血糖测量",
+        "time": "08:00",
+        "message": "早上好，lin！该测量空腹血糖了～记得记录在健康追踪表中。新的一天，从关爱自己开始！💪",
+        "enabled": true,
+        "channel": "qqbot"
+      },
+      {
+        "name": "用药提醒",
+        "time": "08:30",
+        "message": "用药时间到！记得按时服药，健康管理从规律用药开始。💊",
+        "enabled": true,
+        "channel": "qqbot"
+      },
+      {
+        "name": "今日计划制定",
+        "time": "09:00",
+        "message": "花5分钟制定今日计划吧！记住：ADHD友好原则 - 不超过3个主要任务。🎯",
+        "enabled": true,
+        "channel": "qqbot"
+      }
+    ],
+    "workday": [
+      {
+        "name": "每小时起身活动",
+        "interval": 60,
+        "message": "坐太久啦！起身活动一下，喝口水，看看远方～身体需要定期重启！🚶‍♂️",
+        "enabled": true,
+        "channel": "qqbot"
+      },
+      {
+        "name": "Pomodoro休息",
+        "interval": 25,
+        "message": "专注时间结束！休息5分钟，让大脑放松一下。🍅",
+        "enabled": true,
+        "channel": "qqbot"
+      },
+      {
+        "name": "喝水提醒",
+        "interval": 90,
+        "message": "该喝水啦！保持水分对血糖控制和大脑功能都很重要。💧",
+        "enabled": true,
+        "channel": "qqbot"
+      }
+    ],
+    "health": [
+      {
+        "name": "午餐前血糖",
+        "time": "12:00",
+        "message": "午餐时间到！先测血糖再吃饭哦～健康饮食，稳定血糖。🩸",
+        "enabled": true,
+        "channel": "qqbot"
+      },
+      {
+        "name": "午餐后血糖",
+        "time": "14:00",
+        "message": "午餐后2小时，该测血糖啦！看看这餐对血糖的影响如何？📊",
+        "enabled": true,
+        "channel": "qqbot"
+      },
+      {
+        "name": "下午运动提醒",
+        "time": "16:00",
+        "message": "运动时间到！轻度活动可以帮助控制血糖、改善ADHD症状。🏃‍♂️",
+        "enabled": true,
+        "channel": "qqbot"
+      },
+      {
+        "name": "晚餐前血糖",
+        "time": "18:30",
+        "message": "晚餐前血糖测量时间～记录数据，为健康晚餐做准备。🍽️",
+        "enabled": true,
+        "channel": "qqbot"
+      },
+      {
+        "name": "晚餐后血糖",
+        "time": "20:30",
+        "message": "晚餐后2小时血糖测量。今天饮食控制得怎么样？🩸",
+        "enabled": true,
+        "channel": "qqbot"
+      }
+    ],
+    "evening": [
+      {
+        "name": "晚间复盘",
+        "time": "21:00",
+        "message": "晚间复盘时间！花10分钟回顾今天，计划明天。进步在于每日反思。📝",
+        "enabled": true,
+        "channel": "qqbot"
+      },
+      {
+        "name": "睡前血糖",
+        "time": "22:00",
+        "message": "睡前血糖测量，确保夜间安全。好好休息，明天继续努力！🌙",
+        "enabled": true,
+        "channel": "qqbot"
+      },
+      {
+        "name": "用药提醒",
+        "time": "22:30",
+        "message": "睡前用药时间。规律用药是健康管理的基础。💊",
+        "enabled": true,
+        "channel": "qqbot"
+      }
+    ],
+    "weekly": [
+      {
+        "name": "周体重测量",
+        "day": "monday",
+        "time": "08:00",
+        "message": "周一早晨，该测量体重了！记录变化，调整计划。⚖️",
+        "enabled": true,
+        "channel": "qqbot"
+      },
+      {
+        "name": "周健康回顾",
+        "day": "sunday",
+        "time": "20:00",
+        "message": "周日晚上，进行一周健康回顾吧！看看进步，调整策略。📈",
+        "enabled": true,
+        "channel": "qqbot"
+      }
+    ]
+  },
+  "adhd_specific": {
+    "focus_reminders": [
+      {
+        "trigger": "task_switch",
+        "message": "注意任务切换！完成当前任务再开始新的。一次只做一件事。🎯",
+        "enabled": true
+      },
+      {
+        "trigger": "distraction",
+        "message": "注意力飘走了？深呼吸，回到当前任务。你可以的！💪",
+        "enabled": true
+      },
+      {
+        "trigger": "overwhelm",
+        "message": "感觉 overwhelmed？分解任务，从最小的第一步开始。🚀",
+        "enabled": true
+      }
+    ],
+    "reward_system": {
+      "task_completion": "完成主要任务后，给自己5分钟休息或小奖励",
+      "health_goal": "达成健康目标，记录成就并适当奖励",
+      "daily_completion": "完成全天计划，进行简单的自我肯定"
+    }
+  },
+  "emergency": {
+    "low_blood_sugar": {
+      "symptoms": ["心慌", "出汗", "手抖", "头晕", "饥饿感"],
+      "action": "立即测量血糖，如<3.9mmol/L，补充15g快速碳水化合物",
+      "reminder": "低血糖警报！请立即处理并记录情况。⚠️"
+    },
+    "high_blood_sugar": {
+      "symptoms": ["口渴", "多尿", "疲劳", "视力模糊"],
+      "action": "测量血糖，如>13.9mmol/L，多喝水，适当活动，必要时就医",
+      "reminder": "高血糖注意！请检查并调整。⚠️"
+    }
+  },
+  "settings": {
+    "timezone": "Asia/Shanghai",
+    "quiet_hours": {
+      "start": "23:00",
+      "end": "07:00",
+      "enabled": true
+    },
+    "weekend_adjustments": {
+      "enabled": true,
+      "morning_delay": 60,
+      "health_reminders": true,
+      "work_reminders": false
+    },
+    "channels": {
+      "primary": "qqbot",
+      "backup": "none"
+    }
+  }
+}
